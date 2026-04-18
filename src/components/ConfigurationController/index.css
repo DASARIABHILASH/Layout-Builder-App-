@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.div2 {
+  margin-top: 0px;
+  padding-left: 60px;
+  width: 100vw;
+  height: 25%;
+  background-color: #475569;
+}
+.ConH1 {
+  font-size: 35px;
+  font-weight: 700;
+  font-family: Roboto;
+  color: white;
+}
+
+.label1 {
+  font-size: 12px;
+  color: white;
+  font-weight: 300;
+  margin-top: 2px;
+}
+.div6 {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  margin-top: 3px;
+}
